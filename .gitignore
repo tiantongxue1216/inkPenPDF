@@ -1,0 +1,31 @@
+# ---- build output / PyInstaller ----
+build/
+dist/
+_work/
+_work2/
+out/
+out2/
+release/
+*.spec.bak
+
+# ---- test & screenshot artefacts ----
+shots/*.pdf
+shots/fold*.pdf
+shots/rotated*.pdf
+shots/inplace.pdf
+shots/exported.pdf
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- editors / os ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
